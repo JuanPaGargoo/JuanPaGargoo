@@ -6,18 +6,18 @@ Tengo las materias concluidas en el TecNM Campus Morelia, con especialidad en se
 
 **Disponible para:** ![Empleo](https://img.shields.io/badge/Empleo-16A34A?style=flat-square) ![Residencias](https://img.shields.io/badge/Residencias-0891B2?style=flat-square) ![Proyectos independientes](https://img.shields.io/badge/Proyectos%20independientes-EA580C?style=flat-square)
 
-## 🚀 Proyectos
+## Proyectos
 
 | Proyecto | Qué es | Área |
 | :-- | :-- | :-- |
-| ☁️ **Servicios en la nube** | App de torneos de videojuegos en Kubernetes y SaaS de reporte de fallas en AWS. Académico. | ![Nube](https://img.shields.io/badge/Nube-2563EB?style=flat-square) |
-| 🔐 **Control de acceso facial** | Maqueta con Raspberry Pi que reconoce rostros y abre una puerta. Académico, en equipo. | ![IoT](https://img.shields.io/badge/IoT-16A34A?style=flat-square) ![IA](https://img.shields.io/badge/IA-7C3AED?style=flat-square) |
-| 🎾 **Paddle One** | App para reservar clases y servicios de pádel; desarrollé la mayor parte del backend. Académico, en equipo. | ![Backend](https://img.shields.io/badge/Backend-DB2777?style=flat-square) |
-| 🌪️ **Clasificación de catástrofes** | Red neuronal convolucional que distingue tipos de catástrofe en imágenes. Académico. | ![IA](https://img.shields.io/badge/IA-7C3AED?style=flat-square) |
+| **Servicios en la nube** | App de torneos de videojuegos en Kubernetes y SaaS de reporte de fallas en AWS. Académico. | ![Nube](https://img.shields.io/badge/Nube-2563EB?style=flat-square) |
+| **Control de acceso facial** | Maqueta con Raspberry Pi que reconoce rostros y abre una puerta. Académico, en equipo. | ![IoT](https://img.shields.io/badge/IoT-16A34A?style=flat-square) ![IA](https://img.shields.io/badge/IA-7C3AED?style=flat-square) |
+| **Paddle One** | App para reservar clases y servicios de pádel; desarrollé la mayor parte del backend. Académico, en equipo. | ![Backend](https://img.shields.io/badge/Backend-DB2777?style=flat-square) |
+| **Clasificación de catástrofes** | Red neuronal convolucional que distingue tipos de catástrofe en imágenes. Académico. | ![IA](https://img.shields.io/badge/IA-7C3AED?style=flat-square) |
 
 El código es privado. Los detalles están en **[juanpagargoo.dev](https://juanpagargoo.dev)**.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 | | |
 | :-- | :-- |
